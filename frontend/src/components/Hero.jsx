@@ -137,8 +137,8 @@ function Hero() {
                 {/* Main center profile photo holder - Background color classes removed for transparency */}
                 <div className="relative z-10 w-44 h-44 sm:w-56 sm:h-56 md:w-60 md:h-60 rounded-full overflow-hidden border-4 border-white dark:border-zinc-800 shadow-xl bg-transparent">
                   <img
-                    src="/ahmad.png"
-                    alt="Irshad Ahmad AWS DevOps Engineer"
+                    src="/Danish.jpeg"
+                    alt="Danish Ali AWS DevOps Engineer"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -162,7 +162,7 @@ function Hero() {
                 transition={{ delay: 0.3 }}
                 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mt-2 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 dark:from-blue-500 dark:via-purple-500 dark:to-pink-500 bg-clip-text text-transparent leading-tight tracking-tight"
               >
-                Irshad Ahmad
+                Danish Ali
               </motion.h1>
 
               {/* Dynamic rolling role title container */}
@@ -217,8 +217,8 @@ function Hero() {
                 <motion.a
                   whileHover={{ scale: 1.03, y: -1 }}
                   whileTap={{ scale: 0.98 }}
-                  href="/Irshad_Ahmad_Resume.pdf"
-                  download="Irshad_Ahmad_Resume.pdf"
+                  href="/Danish_Ali_Resume.pdf"
+                  download="Danish_Ali_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-36 h-11 rounded-xl font-bold text-sm tracking-wide flex items-center justify-center gap-2 cursor-pointer transition-all duration-300 border border-slate-300 dark:border-zinc-800 bg-white/80 dark:bg-zinc-900/40 text-slate-700 dark:text-zinc-300 hover:border-purple-500 dark:hover:border-purple-400 hover:text-purple-600 dark:hover:text-purple-400 backdrop-blur-sm"
@@ -241,7 +241,7 @@ function Hero() {
                     ease: "easeInOut",
                   }}
                   whileHover={{ scale: 1.35, y: 0 }}
-                  href="https://github.com/IrshadAliAhmad"
+                  href="https://github.com/Danishali1001"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-500 dark:text-zinc-500 hover:text-slate-900 dark:hover:text-white transition-colors"
@@ -261,7 +261,7 @@ function Hero() {
                     delay: 0.3,
                   }}
                   whileHover={{ scale: 1.35, y: 0 }}
-                  href="https://www.linkedin.com/in/irshadahmad444"
+                  href="https://www.linkedin.com/in/danishali1001"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-500 dark:text-zinc-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"

@@ -70,6 +70,6 @@ A production-ready backend for my personal portfolio website built with Node.js,
 
 ## Author
 
-Irshad Ahmad
+Danish Ali
 
 Frontend Developer | Full Stack Developer | DevOps Learner

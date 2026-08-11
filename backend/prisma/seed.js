@@ -5,7 +5,7 @@ import { PrismaClient } from "@prisma/client";
 const prisma = new PrismaClient();
 
 async function main() {
-  const adminEmail = "irshadaliahmad587@gmail.com";
+  const adminEmail = "ali9548061@gmail.com";
 
   const existingAdmin = await prisma.user.findUnique({
     where: {
@@ -22,7 +22,7 @@ async function main() {
 
   await prisma.user.create({
     data: {
-      name: "Irshad Ahmad",
+      name: "Danish Ali",
       email: adminEmail,
       password: hashedPassword,
       role: "ADMIN",

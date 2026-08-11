@@ -1,7 +1,7 @@
 export const personalInfo = {
-  name: "Irshad Ahmad",
+  name: "Danish Ali",
   role: "Cloud & DevOps Engineer",
-  email: "Irshadaliahmad587@gmail.com",
-  github: "https://github.com/IrshadAliAhmad",
-  linkedin: "https://www.linkedin.com/in/irshadahmad444",
+  email: "ali9548061@gmail.com",
+  github: "https://github.com/Danishali1001",
+  linkedin: "https://www.linkedin.com/in/danishali1001",
 };

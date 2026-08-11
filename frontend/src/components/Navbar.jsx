@@ -63,7 +63,7 @@ function Navbar({ darkMode, setDarkMode }) {
               whileHover={{ scale: 1.05 }}
               className="text-2xl sm:text-3xl font-black bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent cursor-pointer tracking-wider shrink-0"
             >
-              I A
+              D A
             </motion.h1>
 
             {/* Desktop Menu and Action Controls */}

@@ -28,7 +28,7 @@ function Footer() {
         {/* Left Area: Developer brand name credentials info */}
         <div className="text-center sm:text-left">
           <p className="text-sm font-bold text-zinc-800 dark:text-zinc-100 tracking-wide transition-colors duration-300">
-            Irshad Ahmad
+            Danish Ali
           </p>
           <p className="text-xs text-slate-500 dark:text-zinc-500 mt-1 transition-colors duration-300">
             Cloud & DevOps Engineering Specialist Portfolio
@@ -40,7 +40,7 @@ function Footer() {
           
           {/* GitHub Profile URL Badge Link */}
           <motion.a
-            href="https://github.com/IrshadAliAhmad"
+            href="https://github.com/Danishali1001"
             target="_blank"
             rel="noreferrer"
             whileHover={{ scale: 1.15, y: -2 }}
@@ -51,7 +51,7 @@ function Footer() {
 
           {/* LinkedIn Profile URL Badge Link */}
           <motion.a
-            href="https://www.linkedin.com/in/irshadahmad444"
+            href="https://www.linkedin.com/in/danishali1001"
             target="_blank"
             rel="noreferrer"
             whileHover={{ scale: 1.15, y: -2 }}
@@ -62,7 +62,7 @@ function Footer() {
 
           {/* Direct Gmail Compose Window Link Badge */}
           <motion.a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=irshadaliahmad587@gmail.com"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=ali9548061@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.15, y: -2 }}
@@ -75,7 +75,7 @@ function Footer() {
         {/* Right Area: Copyright documentation tag + Back to Top interactive trigger */}
         <div className="flex flex-col items-center sm:items-end gap-2">
           <p className="text-xs text-slate-500 dark:text-zinc-500 font-medium tracking-wide transition-colors duration-300">
-            © 2026 Irshad Ahmad. All Rights Reserved.
+            © 2026 Danish Ali. All Rights Reserved.
           </p>
 
           {/* Interactive UI Action Button element scrolling view frame up */}

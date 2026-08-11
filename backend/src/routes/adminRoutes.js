@@ -7,8 +7,8 @@ const router = express.Router();
 // Temporary Admin
 // Later replace with Prisma Database
 const ADMIN = {
-  email: "irshadaliahmad587@gmail.com",
-  password: "Irshad$Ahmad$386",
+  email: "ali9548061@gmail.com",
+  password: "Admin@123",
 };
 
 // =======================
@@ -82,8 +82,8 @@ router.get("/contact", verifyToken, (req, res) => {
   res.json([
     {
       _id: 1,
-      name: "Irshad Ahmad",
-      email: "irshadaliahmad587@gmail.com",
+      name: "Danish Ali",
+      email: "ali9548061@gmail.com",
       message: "Hello Admin!",
       createdAt: new Date(),
     },
